@@ -9,7 +9,7 @@ Math, String, Euclidean Algorithm, Greatest Common Divisor
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 9.8 MB
+- **Memory:** 9.6 MB
 
 ---
 
