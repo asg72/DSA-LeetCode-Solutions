@@ -8,8 +8,8 @@
 Array, Greedy, Longest Increasing Subsequence
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 115.7 MB
+- **Runtime:** 3 ms
+- **Memory:** 115.5 MB
 
 ---
 
